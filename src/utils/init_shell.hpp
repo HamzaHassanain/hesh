@@ -17,7 +17,7 @@
 namespace hh
 {
 
-    const std::string config_file = std::string(HOME) + "/.shellyrec";
+    const std::string config_file = std::string(HOME) + "/.heshrec";
 
     std::unordered_map<std::string, std::string> config_variables;
 

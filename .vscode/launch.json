@@ -5,7 +5,7 @@
       "name": "Shell (gdb) Launch",
       "type": "cppdbg",
       "request": "launch",
-      "program": "${workspaceFolder}/build/shell",
+      "program": "${workspaceFolder}/out/hesh",
       "args": [],
       "stopAtEntry": false,
       "cwd": "${fileDirname}",

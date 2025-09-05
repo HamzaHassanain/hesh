@@ -40,7 +40,7 @@ int main()
   hh::setup_readline_wrapping();
 
   // Setup readline history
-  std::string fallback_history_file = std::string(hh::HOME) + "/.shelly_history";
+  std::string fallback_history_file = std::string(hh::HOME) + "/.hesh_history";
   std::string history_file = hh::config_variables.count("HISTFILE") ? hh::config_variables["HISTFILE"] : fallback_history_file;
   std::string env_history_file = std::getenv("HISTFILE") ? std::getenv("HISTFILE") : "";
 

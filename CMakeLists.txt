@@ -31,17 +31,17 @@ set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wall -Wextra -pedantic -g -O0")
 # set CMAKE_MAKE_PROGRAM
 set(CMAKE_MAKE_PROGRAM "make")
 
-add_executable(shell main.cpp ${SOURCE_FILES})
+add_executable(hesh main.cpp ${SOURCE_FILES})
 
 # Link readline if found
 if(READLINE_FOUND)
-    target_include_directories(shell PRIVATE ${READLINE_INCLUDE_DIRS})
-    target_link_libraries(shell PRIVATE ${READLINE_LIBRARIES})
+    target_include_directories(hesh PRIVATE ${READLINE_INCLUDE_DIRS})
+    target_link_libraries(hesh PRIVATE ${READLINE_LIBRARIES})
     message(STATUS "Readline found and linked")
 else()
     message(WARNING "Readline not found, trying direct link...")
     # Try direct linking as fallback
-    target_link_libraries(shell PRIVATE readline)
+    target_link_libraries(hesh PRIVATE readline)
 endif()
 
 
