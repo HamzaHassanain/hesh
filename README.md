@@ -1,6 +1,6 @@
-# Hesh - A Modern C++ Shell Implementation
+# Hesh - A Simple C++ Shell Implementation
 
-Hesh is a fully functional Unix shell implementation written in modern C++23. It provides a comprehensive command-line interface with advanced features including command completion, history management, I/O redirection, piping, and a beautiful agnoster-inspired prompt.
+Hesh is a simple functional Unix shell implementation written in C++23. It provides a comprehensive command-line interface with features including command completion, history management, I/O redirection, piping, and a beautiful agnoster-inspired prompt.
 
 ## ✨ Features
 
