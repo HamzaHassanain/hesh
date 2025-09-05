@@ -277,6 +277,15 @@ ls non_existent 2> error.log
 history 5
 ```
 
+## 📚 Documentation
+
+- **[DOCUMENTATION.md](DOCUMENTATION.md)** - Complete technical documentation covering:
+  - Detailed architecture overview
+  - File-by-file code documentation
+  - API reference and design patterns
+  - Performance characteristics
+  - Extension guides for developers
+
 ## 🤝 Contributing
 
 1. Fork the repository
